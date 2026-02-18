@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<link href="icon.png" rel="icon" sizes="16x16" type="image/png" />
+<title>Cubic FinOps Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="header">
+<link href="icon.png" rel="icon" sizes="32x32" type="image/png" />    
+<h1>CUBIC FinOps Dashboard</h1>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h3>Total Cost</h3>
+<h2 id="totalCost">$0</h2>
+</div>
+
+<div class="card">
+<h3>This Month</h3>
+<h2 id="monthCost">$0</h2>
+</div>
+
+<div class="card">
+<h3>Total Accounts</h3>
+<h2 id="accounts">0</h2>
+</div>
+
+</div>
+
+<div class="chart-container">
+
+<h3>Cost by Account</h3>
+
+<canvas id="accountChart"></canvas>
+
+</div>
+
+<div class="chart-container">
+
+<h3>Cost by Service</h3>
+
+<canvas id="serviceChart"></canvas>
+
+</div>
+
+<div class="chart-container">
+
+<h3>Monthly Trend</h3>
+
+<canvas id="trendChart"></canvas>
+
+</div>
+
+<script src="api.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>

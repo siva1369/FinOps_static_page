@@ -1,0 +1,17 @@
+AWS Organizations
+      ↓
+Cost and Usage Report (CUR)
+      ↓
+S3 Bucket
+      ↓
+Athena
+      ↓
+Lambda / API (optional)
+      ↓
+Static Website (S3)
+      ↓
+CloudFront
+      ↓
+Users (Account Owners)
+
+
